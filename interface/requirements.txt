@@ -1,0 +1,7 @@
+streamlit>=1.13.0
+numpy
+pillow
+scikit-learn
+transformers
+torch
+altair
